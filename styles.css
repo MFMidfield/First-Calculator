@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator{
+    display: flex;
+    flex-direction: column;
+}
+
+button{
+    padding: 1.5rem;
+}
+
+.display{
+    padding: 1rem;
+}
+
+.key{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
